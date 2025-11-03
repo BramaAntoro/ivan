@@ -1,31 +1,24 @@
-import { Academic } from './component/Academic'
-import { Boilerplate } from './component/Boilerplate'
-import { Form } from './component/Form'
-import { Header } from './component/Header'
-import { Language } from './component/Language'
-import { Profile } from './component/Profile'
-import { Project } from './component/Project'
-import { Sertifikat } from './component/Sertifikat'
-import { Skill } from './component/Skill'
-import { Work } from './component/Work'
-import './index.css'
+import { Header } from './component/Header';
+import { Profile } from './component/Profile';
+import { Services } from './component/Services';
+import { Portfolio } from './component/Portfolio';
+import { Clients } from './component/Clients';
+import { Contact } from './component/Contact';
+import './index.css';
 
-
-const app = function App() {
+const App = function App() {
   return (
     <>
       <Header />
-      <Profile />
-      <Skill />
-      <Language />
-      <Academic />
-      <Work />
-      <Project />
-      <Sertifikat />
-      <Form />
-      <Boilerplate />
+      <main>
+        <Profile />
+        <Services />
+        <Portfolio />
+        <Clients />
+        <Contact />
+      </main>
     </>
-  )
-}
+  );
+};
 
-export default app
+export default App;
